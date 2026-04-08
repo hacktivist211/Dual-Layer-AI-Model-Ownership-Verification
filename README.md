@@ -24,8 +24,6 @@ A dual-mechanism watermarking system for proving ownership of language models un
 
 ## Problem Statement
 
-**PS7 — Proving Ownership of AI Models**
-
 Training AI models requires significant computational resources, domain expertise, and proprietary data. Once deployed, models can be copied, fine-tuned, or redistributed without attribution. The goal is to embed a verifiable ownership mechanism that:
 
 - Works under both white-box conditions (direct weight access) and black-box conditions (API/output-only access)
