@@ -349,4 +349,4 @@ Kuditipudi, R., Thickstun, J., Hashimoto, T., and Liang, P. (2024). Robust disto
 
 ## License
 
-This project was developed for the IEEE SIGHT hackathon under PS7. The watermarking key files (`X.npy`, `b.npy`) must be kept private by the model owner and are not included in this repository. The model weights in `watermarked_gpt2/` are derived from `openai-community/gpt2` under the MIT license.
+This project was developed for the IEEE SIGHT hackathon under PS7. The watermarking key files (`X.npy`, `b.npy`) must be kept private and are not included in this repository. The model weights in `watermarked_gpt2/` are derived from `openai-community/gpt2` under the MIT license.
